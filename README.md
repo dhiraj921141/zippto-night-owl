@@ -1,6 +1,6 @@
 # Zippto Night Owl – Business Intelligence & Unit-Economics Analysis
 
-**India AI Open Round 2 – Data Analyst (Gen AI)**
+**India AI Open Round 2 – Data Analyst (Gen AI)***
 
 End-to-end analytics project evaluating whether Zippto's late-night delivery service (00:00–04:00 IST, launched 28 September 2026) is financially sustainable, how customer behavior and common-threshold delivery SLA compare between day and night, and whether the free-delivery A/B test drives profitable growth.
 
